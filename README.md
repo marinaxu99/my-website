@@ -1,32 +1,25 @@
 # Marina Mingnan Xu — personal archive
 
-A static personal website for design, film, web tools, and material experiments. No installation or build step is required to use it.
+Static personal website (marinamingnanxu.com): design, clay, and film. Plain HTML/CSS with one small script. No build step.
 
 ## Pages
 
-- `index.html`: selected projects and the complete index.
-- `lab.html`: ceramics and handwritten type.
-- `about.html`: a personal introduction.
-- Six individual project pages, with original imagery and process material where available.
-- `claystory.html`, `gateway.html`, and `arki_main.html` preserve older entry URLs.
+- `index.html` — hero, selected work carousel, the full index, lab teaser.
+- `lab.html`, `about.html`, `contact.html`.
+- Project pages, in index order: `arki-pictures.html`, `wrap-sheet.html`, `nan-typeface.html`, `nan-studio.html` (clay practice), `sous-chef.html`, `everyday-gourmet.html`.
+- Redirects for old URLs: `gateway.html`, `claystory.html`, `arki_main.html`, `handwritten-type.html`.
 
-Open `index.html` in a browser to preview. For a local server, run `python3 -m http.server 8000` from this folder and open `http://localhost:8000`.
+## Files
 
-## Editing
+- `css/base.css` (shared, includes the font faces), `home.css`, `pages.css`, `project.css`, `project-collages.css`.
+- `scripts/spotlight.js` — home carousel and the scroll focus effect. The blur only applies when JavaScript runs (`html.js`).
+- `fonts/` — self-hosted Space Grotesk and Space Mono (no Google Fonts, so pages also load in mainland China).
+- `assets/` — images (WebP where possible, aim for ~200 KB or less) and the Everyday Gourmet PDF.
 
-All pages are ordinary HTML and share `css/styles.css`. Images and the Everyday Gourmet archive are in `assets/`. Fonts load from Google Fonts, with system fallbacks when offline. The site works without JavaScript.
+## Adding a project
 
-For consistent edits across navigation, footers, and project metadata, edit `scripts/build.py` and run `python3 scripts/build.py`. This regenerates the HTML pages; direct HTML edits will be overwritten. CSS and assets are preserved.
+Update every place together: the spotlight panel (if it's a highlight), the index row, "Archive entry 0X / 0N" on each project page, the "Next in the archive" chain, and the "All projects / 0N" count on the home page.
 
-## Publication
+## Preview
 
-These files are ready for static hosting. The existing `CNAME` for `marinamingnanxu.com` is preserved. The site has not been deployed and the current public website has not been changed. Keep a backup of the current host/repository before replacing its website files. Place this folder’s contents at the hosting root, rather than nesting the folder itself.
-
-## Content still to add
-
-- The actual handwritten font and a specimen. The current type page explicitly says its display text is not the custom font.
-- More Arki identity/website/process images and individual film projects.
-- Current Wrap Sheet screenshots. Its cover is a title graphic, not a product screenshot.
-- Further ceramics images and process notes when available.
-
-Sous Chef is linked as an experimental demo with an AI availability note. Its project and backend have not been modified. Everyday Gourmet is presented as an academic concept, with its original PDF available to read.
+Run `python3 -m http.server 8000` in this folder and open http://localhost:8000.

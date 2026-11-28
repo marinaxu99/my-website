@@ -7,6 +7,9 @@
 .collage-meta-bottom {
     display: flex;
     justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 6px 24px;
+    align-self: stretch;
     font-size: clamp(9.5px, 0.85vw, 11px);
     letter-spacing: 0.08em;
     color: var(--muted);

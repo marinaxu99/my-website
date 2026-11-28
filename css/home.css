@@ -4,10 +4,10 @@
    VIEWPOINT FOCUS / BLUR TRANSITIONS
    ========================================================================== */
 
-.hero,
-.spotlight-section,
-.archive,
-.closing-stage {
+.js .hero,
+.js .spotlight-section,
+.js .archive,
+.js .closing-stage {
     opacity: 0.32;
     filter: blur(5px);
     transform: translateY(4px);
@@ -17,10 +17,10 @@
     will-change: opacity, filter, transform;
 }
 
-.hero.is-focused,
-.spotlight-section.is-focused,
-.archive.is-focused,
-.closing-stage.is-focused {
+.js .hero.is-focused,
+.js .spotlight-section.is-focused,
+.js .archive.is-focused,
+.js .closing-stage.is-focused {
     opacity: 1;
     filter: blur(0px);
     transform: translateY(0);
