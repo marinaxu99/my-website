@@ -13,6 +13,7 @@
     --paper: #faf9f6;
     --ink: #24241f;
     --muted: #696960;
+    --body: #4a4a43;
     --line: #cecec5;
     --accent: #c44424;
     --sans: 'Space Grotesk', -apple-system, BlinkMacSystemFont, sans-serif;
@@ -114,9 +115,8 @@ summary:focus-visible {
 }
 
 .brand img {
-    width: 58px;
-    height: 38px;
-    object-fit: contain;
+    width: auto;
+    height: 24px;
 }
 
 .brand span {
@@ -313,8 +313,8 @@ summary:focus-visible {
     }
 
     .brand img {
-        width: 42px;
-        height: 32px;
+        width: auto;
+        height: 20px;
     }
 
     .nav-links {

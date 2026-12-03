@@ -11,59 +11,107 @@
     <meta property="og:title" content="NAN typeface — Marina Mingnan Xu">
     <meta property="og:description" content="NAN, a typeface family I’m drawing: a square-round grotesk for text and a matching mono.">
     <meta property="og:url" content="https://marinamingnanxu.com/nan-typeface.html">
-    <meta name="twitter:card" content="summary">
+    <meta property="og:image" content="https://marinamingnanxu.com/assets/share-card.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Marina Mingnan Xu: design, clay and film. marinamingnanxu.com">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://marinamingnanxu.com/assets/share-card.png">
     <meta name="theme-color" content="#faf9f6">
     <link rel="icon" type="image/png" href="assets/nanlogo.png">
     <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/nan-fonts.css">
+    <link rel="stylesheet" href="css/type-nan.css">
     <link rel="stylesheet" href="css/project.css">
 </head>
 
 <body><a class="skip" href="#main">Skip to content</a>
     <header class="wrap">
         <nav class="site-nav" aria-label="Main navigation"><a class="brand" href="index.html"
-                aria-label="Marina Mingnan Xu — home"><img src="assets/nanlogo.png" alt=""><span>marina<br>mingnan
+                aria-label="Marina Mingnan Xu — home"><img src="assets/nanlogo-nav.png" alt=""><span>marina<br>mingnan
                     xu</span></a>
             <div class="nav-links"><a href="index.html">Index</a><a href="lab.html">Lab</a><a
                     href="about.html">About</a><a href="contact.html">Contact</a></div>
         </nav>
     </header>
     <main id="main" class="wrap">
-        <header class="project-header"><a class="back-link" href="index.html#archive">← Back to the index</a>
+        <header class="project-header"><a class="back-link" id="project-back-link" href="index.html#archive">← Back to
+                the index</a>
             <h1>NAN typeface</h1>
-            <p class="intro">A typeface of my own, for reading and for code.</p>
+            <p class="intro">A typeface of my own, for reading and for the record.</p>
             <div class="project-meta">
                 <div><span class="eyebrow muted">Practice</span><span>Type design</span></div>
-                <div><span class="eyebrow muted">Status</span><span>In development</span></div>
-                <div><span class="eyebrow muted">Archive entry</span><span>03 / 06</span></div>
+                <div><span class="eyebrow muted">Status</span><span>v0.1.5 · in use on this site</span></div>
+                <div><span class="eyebrow muted">Archive entry</span><span>04 / 08</span></div>
             </div>
         </header>
         <div class="project-hero">
-            <div class="project-art type-specimen"><span class="eyebrow">A note from the lab</span><strong>Letters
-                    with<br>my stamp on them.</strong>
-                <p>NAN text + NAN mono.<br>Specimen to come.</p>
-            </div>
+            <div class="project-art shot nan-shot"><img src="assets/nan-hero.webp"
+                    alt="Cover: the word nan in NAN Grotesk Bold with a blue full stop, beside NAN Grotesk and NAN Code"></div>
         </div>
         <section class="project-copy">
             <h2>Why a typeface</h2>
             <div>
-                <p>NAN is the stamp I put on everything I make. A typeface felt like the most natural place for that
-                    stamp to live: something I can use on every page, poster, and screen I design.</p>
+                <p>NAN is the stamp I put on everything I make, from clay to film sets to the web. The typeface gives
+                    that stamp a voice: NAN Grotesk speaks, and NAN Code keeps the record.</p>
+                <p>This website is set in it, so you’re reading it now.</p>
             </div>
         </section>
         <section class="project-copy">
-            <h2>Two styles, one family</h2>
+            <h2>The square-round idea</h2>
             <div>
-                <p>I’m drawing a Latin family in two parts. The text style is a square-round grotesk, built to stay
-                    easy to read over long passages. The mono style shares the same square-round feel, for code and
-                    small details.</p>
-                <p>The rule I’m holding myself to: every glyph has to be usable. Letters, numbers, and punctuation
-                    should feel balanced and coherent within each style.</p>
-                <p class="note">Work in progress. The lettering on this page is the website’s regular typography, not
-                    NAN yet.</p>
+                <p>Every bowl in NAN is a rounded square: not a circle, not a box, but in between. Circles alone felt
+                    soft and generic, and squares alone felt cold. The same shape runs through both families, so a title
+                    in NAN Grotesk and a timecode in NAN Code read as one voice.</p>
+                <p>Nine directions came first, over three rounds. 1d won a long-reading test against the wider 1e, and
+                    2e took the mono slot because it shares 1d’s bowls and stays clear at label sizes.</p>
             </div>
         </section>
-        <div class="next-project"><span class="eyebrow">Next in the archive</span><a href="nan-studio.html">Clay
-                practice ↗</a></div>
+        <section class="nan-sheet" aria-label="NAN type sample">
+            <div class="nan-row"><span class="nan-tag">NAN Grotesk · Regular 400</span><p class="nan-g" style="font-weight: 400">Late light, 2026 — every frame starts with a question.</p></div>
+            <div class="nan-row"><span class="nan-tag">NAN Grotesk · Medium 500</span><p class="nan-g" style="font-weight: 500">Late light, 2026 — every frame starts with a question.</p></div>
+            <div class="nan-row"><span class="nan-tag">NAN Grotesk · Bold 700</span><p class="nan-g" style="font-weight: 700">Late light, 2026 — every frame starts with a question.</p></div>
+            <div class="nan-row"><span class="nan-tag">NAN Code · Regular 400</span><p class="nan-c" style="font-weight: 400">ROLL 08 · TC 00:12:48:20 · f/2.8 · 24°C</p></div>
+            <div class="nan-row"><span class="nan-tag">NAN Code · Bold 700</span><p class="nan-c" style="font-weight: 700">ROLL 08 · TC 00:12:48:20 · f/2.8 · 24°C</p></div>
+        </section>
+        <div class="gallery compact four">
+            <figure><a href="assets/nan-directions.webp" target="_blank" rel="noopener noreferrer"
+                    aria-label="Open full-size: 01 / Nine directions, 1a to 2e"><img src="assets/nan-directions.webp"
+                        alt="Nine type directions side by side, with 1d and 2e outlined as the chosen pair"
+                        loading="lazy"></a>
+                <figcaption>01 / Nine directions, 1a–2e, and why 1d + 2e · Open image ↗</figcaption>
+            </figure>
+            <figure><a href="assets/nan-progress.webp" target="_blank" rel="noopener noreferrer"
+                    aria-label="Open the full development log"><img src="assets/nan-refinements.webp"
+                        alt="Before and after: mono letters filling their cells, and the figures evened out"
+                        loading="lazy"></a>
+                <figcaption>02 / Refinements, then and now · Open the full development log ↗</figcaption>
+            </figure>
+            <figure><a href="assets/nan-grotesk-glyphs.webp" target="_blank" rel="noopener noreferrer"
+                    aria-label="Open full-size: 03 / NAN Grotesk characters"><img src="assets/nan-grotesk-glyphs.webp"
+                        alt="All 94 NAN Grotesk characters: capitals, lowercase, figures, punctuation and symbols"
+                        loading="lazy"></a>
+                <figcaption>03 / NAN Grotesk, 94 characters · Open image ↗</figcaption>
+            </figure>
+            <figure><a href="assets/nan-code-glyphs.webp" target="_blank" rel="noopener noreferrer"
+                    aria-label="Open full-size: 04 / NAN Code characters"><img src="assets/nan-code-glyphs.webp"
+                        alt="All 94 NAN Code characters: capitals, lowercase, figures, punctuation and symbols"
+                        loading="lazy"></a>
+                <figcaption>04 / NAN Code, 94 characters · Open image ↗</figcaption>
+            </figure>
+        </div>
+        <section class="project-copy">
+            <h2>What’s in it</h2>
+            <div>
+                <p>NAN Grotesk in Regular, Medium, and Bold for titles, headings, and reading. NAN Code in Regular and
+                    Bold for labels, credits, timecode, and data. Each weight has 94 characters, including ₩, ©, ° and
+                    ×, and each Grotesk weight carries about 3,400 kerning pairs, checked by eye in real words.</p>
+                <p class="note">Still to come: accented letters and more currency signs, a Korean companion, italics,
+                    and print proofing. Until then, characters NAN doesn’t have yet, like arrows and Korean, fall back to
+                    Space Grotesk and the system fonts.</p>
+            </div>
+        </section>
+        <div class="next-project"><span class="eyebrow">Next in the archive</span><a href="typetune.html">Typetune ↗</a></div>
     </main>
     <footer class="site-footer wrap" id="contact">
         <div class="footer-top">
@@ -87,6 +135,24 @@
         <div class="footer-bottom"><span>© 2026 Marina Mingnan Xu</span><span>An ongoing collection. Designed & built by
                 Marina.</span></div>
     </footer>
+    <script>
+        (function () {
+            const backLink = document.getElementById('project-back-link');
+            if (!backLink) return;
+
+            const params = new URLSearchParams(window.location.search);
+            const origin = params.get('from');
+            const projectIndex = params.get('project');
+
+            if (origin === 'spotlight' && projectIndex !== null) {
+                backLink.textContent = '← Back to selected work';
+                backLink.href = `index.html?project=${projectIndex}#selected-work`;
+            } else {
+                backLink.textContent = '← Back to the index';
+                backLink.href = 'index.html#archive';
+            }
+        })();
+    </script>
 </body>
 
 </html>

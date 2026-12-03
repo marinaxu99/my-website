@@ -151,7 +151,7 @@ document.addEventListener('DOMContentLoaded', () => {
     }
 
     // -------------------------------------------------------------
-    // 2. Viewpoint Focus / Blur Transition (Dominant Center Section)
+    // 2. Viewpoint Focus: fade + grey the sections you are not looking at
     // -------------------------------------------------------------
     const focusSections = document.querySelectorAll('.hero, .spotlight-section, .archive, .closing-stage');
 
@@ -183,12 +183,13 @@ document.addEventListener('DOMContentLoaded', () => {
                 }
             });
 
+            // At the very bottom of the page the last section can't reach the centre line, so focus it anyway
+            if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 4) {
+                closestSection = focusSections[focusSections.length - 1];
+            }
+
             focusSections.forEach(sec => {
-                if (sec === closestSection) {
-                    sec.classList.add('is-focused');
-                } else {
-                    sec.classList.remove('is-focused');
-                }
+                sec.classList.toggle('is-focused', sec === closestSection);
             });
         }
 

@@ -1,0 +1,6 @@
+/* NAN typeface v0.1.5 (c) 2026 Marina Mingnan Xu. Font files only; used by the NAN typeface page and by type-nan.css. */
+@font-face { font-family: "NAN Grotesk"; src: url("../fonts/nan/NAN-1d-Grotesk-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "NAN Grotesk"; src: url("../fonts/nan/NAN-1d-Grotesk-Medium.woff2") format("woff2"); font-weight: 500; font-style: normal; font-display: swap; }
+@font-face { font-family: "NAN Grotesk"; src: url("../fonts/nan/NAN-1d-Grotesk-Bold.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "NAN Code"; src: url("../fonts/nan/NAN-2e-Code-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "NAN Code"; src: url("../fonts/nan/NAN-2e-Code-Bold.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }

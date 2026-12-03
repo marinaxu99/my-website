@@ -1,0 +1,15 @@
+/* NAN typeface v0.1.5 (c) 2026 Marina Mingnan Xu.
+   Trial: the whole site uses NAN. Space Grotesk / Space Mono stay in base.css as the fallback
+   (they also cover the arrows and other symbols NAN doesn't have yet).
+   To go back to Space only, remove the <link rel="stylesheet" href="css/type-nan.css"> line from each page. */
+@import url("nan-fonts.css");
+
+:root {
+    --sans: 'NAN Grotesk', 'Space Grotesk', -apple-system, BlinkMacSystemFont, sans-serif;
+    --mono: 'NAN Code', 'Space Mono', 'Courier New', monospace;
+}
+
+/* NAN is already tightly spaced and kerned, so the big hero line gets less negative tracking than Space Grotesk needed. */
+.hero h1 {
+    letter-spacing: -0.025em;
+}
